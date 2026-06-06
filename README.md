@@ -52,4 +52,5 @@ I am a results-driven **Software Engineer and IoT Specialist** with an Electrica
 
 *   **Email:** [hansparson013@gmail.com](mailto:hansparson013@gmail.com)
 *   **LinkedIn:** [linkedin.com/in/hans-parson](https://linkedin.com/in/hans-parson)
-*   **Blog:** [blacktedong013.blogspot.com](http://blacktedong013.blogspot.com)
+*   **Portfolio:** [hansparson.github.io](https://hansparson.github.io)
+*   **Blog:** [hansparson.github.io/#blog](https://hansparson.github.io/#blog)
