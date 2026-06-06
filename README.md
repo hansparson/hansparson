@@ -1,37 +1,43 @@
 # Hi there, I'm Hans Parson 👋
 
-### Electrical Engineer turned Backend Developer
+### Software Engineer (Backend, Frontend & IoT)
 
-I am a passionate backend developer who transitioned from Electrical Engineering. I specialize in building concurrent, scalable systems using **Go**, **Python**, and **Docker**, with a strong focus on clean architecture, API design, and automated systems.
-
----
-
-### 💻 Technical Skills
-
-*   **Programming Languages:** Go (Golang), Python, TypeScript, Java, SQL
-*   **Backend Frameworks:** Gin, Echo, Flask, FastAPI
-*   **Databases & Caching:** PostgreSQL, MySQL, Redis, Firebase
-*   **DevOps & Infrastructure:** Docker, Git/GitHub, CI/CD basics
-*   **IoT & Hardware:** NodeMCU (ESP8266), Arduino, Android IoT Integration
+I am a results-driven **Software Engineer and IoT Specialist** with an Electrical Engineering background and **over 5 years of professional experience** in backend development. I specialize in building high-performance RESTful APIs, secure transaction systems, and IoT integrations using **Go (Golang)** and **Python**.
 
 ---
 
-### 🚀 Featured Projects
+### 💻 Tech Stack & Skills
 
-#### 📈 [Metatrader5-XAUUSD-Bot](https://github.com/hansparson/Metatrader5-XAUUSD-Bot)
-*   **Description:** An automated trading bot developed in Python designed to trade the XAUUSD (Gold) pair on MetaTrader 5.
-*   **Tech Stack:** Python, MetaTrader 5 API, pandas, NumPy
-*   **Key Highlights:** Implements automated technical analysis indicators, risk management, and real-time execution.
+*   **Core Backend & DB:** Golang, Python (FastAPI, Flask), PHP, Java, PostgreSQL, MySQL, Redis, MongoDB
+*   **Frontend Frameworks:** React, Flutter (Cross-platform Mobile & Web)
+*   **DevOps & Infrastructure:** Docker, Nginx, Linux (Ubuntu), VPS Deployment, GitLab CI/CD, Git/GitHub
+*   **IoT & Hardware:** Embedded Systems, Arduino, NodeMCU, LoRa, Mesh Topology, PLC
+*   **AI Tools & Productivity:** AI-Assisted Development (Vibe Coding), Cursor, Copilot, LLM Prompt Engineering, RAG
 
-#### 💳 [card-tracker-be](https://github.com/hansparson/card-tracker-be)
-*   **Description:** A scalable backend system built with Go to track card transactions and balances.
-*   **Tech Stack:** Go (Golang), Gin, PostgreSQL, Docker
-*   **Key Highlights:** Implements RESTful API design, database migrations, and clean architecture principles.
+---
 
-#### 📱 [Nodemcu_AndroidStudio](https://github.com/hansparson/Nodemcu_AndroidStudio)
-*   **Description:** An IoT project connecting Android to hardware sensors.
-*   **Tech Stack:** Java, Android SDK, NodeMCU (ESP8266), Firebase Realtime Database
-*   **Key Highlights:** Real-time sensor monitoring from Android and remote LED control.
+### 💼 Professional Experience
+
+*   **Back End Developer** at **PT Verihubs Inteligensia Nusantara** *(Feb 2024 - Present)*
+    *   Developing high-availability APIs, merchant integrations, identity verification systems, and Face Recognition/AML services in Go & Python.
+*   **Back End Developer** at **PT MNC Teknologi Nusantara (MotionPay)** *(Aug 2022 - Feb 2024)*
+    *   Developed core e-money platform features, processing high-volume payments & top-ups. Implemented Bank Indonesia **SNAP** standard APIs.
+
+---
+
+### 🚀 Technical Projects
+
+#### 🛒 [Gostar – Full-Stack C2C Marketplace Platform](https://github.com/hansparson/MarketPlace)
+*   **Tech Stack:** Golang (Echo), React, Flutter, Docker, Nginx, DANA API
+*   **Highlights:** Engineered a cross-platform marketplace app (iOS/Android with Flutter, Web with React) integrated with DANA payment gateway, containerized using Docker and load-balanced via Nginx.
+
+#### 📡 [card-tracker-be – Long-Range (LoRa) Live Device Tracker](https://github.com/hansparson/card-tracker-be)
+*   **Tech Stack:** Go (Golang), Gin, GORM, PostgreSQL, WebSockets, Arduino, Mesh Topology
+*   **Highlights:** Telemetry system utilizing hardware transceivers to transmit geolocation. Designed a peer-to-peer mesh network topology and real-time WebSocket dashboard in React connected to a Go backend.
+
+#### 🤖 [llm-langchain-data-explain – Autonomous Local AI Chatbot Orchestrator](https://github.com/hansparson/llm-langchain-data-explain)
+*   **Tech Stack:** Ollama, LangChain, Python, Retrieval-Augmented Generation (RAG)
+*   **Highlights:** Deployed an independent conversational AI application running localized LLMs via Ollama to maximize data privacy. Developed multi-turn chat memory structures and prompt pipelines.
 
 ---
 
@@ -44,6 +50,6 @@ I am a passionate backend developer who transitioned from Electrical Engineering
 
 ### 📫 Connect with Me
 
-*   **LinkedIn:** [linkedin.com/in/yourprofile](https://linkedin.com) *(Update with your LinkedIn URL)*
+*   **Email:** [hansparson013@gmail.com](mailto:hansparson013@gmail.com)
+*   **LinkedIn:** [linkedin.com/in/hans-parson](https://linkedin.com/in/hans-parson)
 *   **Blog:** [blacktedong013.blogspot.com](http://blacktedong013.blogspot.com)
-*   **Email:** [your.email@example.com](mailto:your.email@example.com) *(Update with your Email)*
